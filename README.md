@@ -32,6 +32,7 @@ I'm an IT System Administrator/Engineer focused on **Identity & Access Managemen
 | AZ-900: Azure Fundamentals | Microsoft | ✅ Earned |
 | SC-900: Security, Compliance & Identity Fundamentals | Microsoft | ✅ Earned |
 | SC-500: Azure Cloud AI Security Engineer Associate | Microsoft | ✅ Earned |
+| SC-100 Microsoft Cybersecurity Architect | Microsoft | In Progess |
 | Okta Certified Consultant | Okta | In Pogress |
 
 ---
