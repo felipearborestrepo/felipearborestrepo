@@ -75,6 +75,8 @@ I'm an IT System Administrator/Engineer focused on **Identity & Access Managemen
 | [Okta + Salesforce SAML 2.0 Single Sign-On](https://github.com/felipearborestrepo/Okta-Salesforce-SAML-2.0-SSO) | SSO, SAML 2.0 |
 | [Okta SCIM 2.0 Provisioning Lab: Joiner → Mover → Leaver](https://github.com/felipearborestrepo/Okta-SCIM-2.0-Provisioning-Lab---Joiner---Mover---Leaver/blob/main/README.md) | SCIM, SAML 2.0, JML |
 | [Okta OIDC Sign-In + Protected API (OAuth 2.0 / API Access Management)](https://github.com/felipearborestrepo/Okta-OIDC-Sign-In-Protected-API-OAuth-2.0-API-Access-Management-) | OIDC, OAuth 2.0 |
+| [Okta SaaS License Reclaim Report](https://github.com/felipearborestrepo/Okta-SaaS-License-Reclaim-Report) | PowerShell,  Okta System Log |
+
 
 </details>
 
