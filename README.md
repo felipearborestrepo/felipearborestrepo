@@ -81,10 +81,12 @@ I'm an IT System Administrator/Engineer focused on **Identity & Access Managemen
 </details>
 
 <details>
-<summary><h3>🔄 Kubernetes☸️ (Docker🐳)</h3></summary>
+<summary><h3>☸️ Kubernetes(Docker🐳)</h3></summary>
+
 | Project | Focus |
 |---|---|
 | [Kubernetes AI Inference Lab](https://github.com/felipearborestrepo/Kubernetes-AI-Inference-Lab) | Kubernetes, Docker,Ollama + TinyLlama |
+| [Part 2: Persistent Storage and Monitoring](https://github.com/felipearborestrepo/Part-2-Persistent-Storage-and-Monitoring) | Kubernetes, Docker, Ollama + TinyLlama, Grafana, Prometheus, Helm v4, PersistentVolumeClaim (PVC)|
 
 
 </details>
