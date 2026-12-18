@@ -78,6 +78,14 @@ I'm an IT System Administrator/Engineer focused on **Identity & Access Managemen
 | [Okta SaaS License Reclaim Report](https://github.com/felipearborestrepo/Okta-SaaS-License-Reclaim-Report) | PowerShell,  Okta System Log |
 | [Snowflake Access Governance with Okta](https://github.com/felipearborestrepo/Snowflake-Access-Governance-with-Okta) | SCIM, SAML, SSO, Snowflake |
 
+</details>
+
+<details>
+<summary><h3>🔄 Kubernetes☸️ (Docker🐳)</h3></summary>
+| Project | Focus |
+|---|---|
+| [Kubernetes AI Inference Lab](https://github.com/felipearborestrepo/Kubernetes-AI-Inference-Lab) | Kubernetes, Docker,Ollama + TinyLlama |
+
 
 </details>
 
